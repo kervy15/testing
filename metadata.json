@@ -1,0 +1,14 @@
+{
+  "name": "STI Muñoz-EDSA Campus Portal",
+  "description": "A high-conversion academic platform featuring a virtual tour, program explorer, and streamlined enrollment funnel inspired by STI College Muñoz–EDSA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "High-conversion enrollment funnel",
+    "Interactive virtual campus tour",
+    "Academic program explorer"
+  ]
+}
